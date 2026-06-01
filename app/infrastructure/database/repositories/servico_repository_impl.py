@@ -11,6 +11,7 @@ class ServicoRepositoryImpl(ServicoRepository):
 
     def create(self, servico: Servico) -> Servico:
         model = ServicoModel(
+            tipo=servico.tipo,
             nome=servico.nome,
             descricao=servico.descricao,
             preco=servico.preco,
@@ -36,6 +37,7 @@ class ServicoRepositoryImpl(ServicoRepository):
             raise ValueError("Servico nao encontrado")
 
         model.nome = servico.nome
+        model.tipo = servico.tipo
         model.descricao = servico.descricao
         model.preco = servico.preco
         model.duracao_minutos = servico.duracao_minutos
@@ -54,10 +56,10 @@ class ServicoRepositoryImpl(ServicoRepository):
     def _to_entity(self, model: ServicoModel) -> Servico:
         return Servico(
             id=model.id,
+            tipo=model.tipo,
             nome=model.nome,
             descricao=model.descricao,
             preco=model.preco,
             duracao_minutos=model.duracao_minutos,
             ativo=model.ativo,
         )
-

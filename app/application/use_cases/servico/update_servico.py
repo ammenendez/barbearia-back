@@ -14,6 +14,7 @@ class UpdateServicoUseCase:
 
         updated = Servico(
             id=servico_id,
+            tipo=data.tipo if data.tipo is not None else current.tipo,
             nome=data.nome if data.nome is not None else current.nome,
             descricao=(
                 data.descricao if data.descricao is not None else current.descricao

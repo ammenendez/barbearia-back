@@ -7,4 +7,3 @@ class DeleteServicoUseCase:
 
     def execute(self, servico_id: int) -> None:
         self.repository.delete(servico_id)
-

@@ -70,4 +70,3 @@ def delete_servico(
     repository: ServicoRepositoryImpl = Depends(get_repository),
 ) -> None:
     DeleteServicoUseCase(repository).execute(servico_id)
-

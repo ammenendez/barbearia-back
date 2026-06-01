@@ -8,4 +8,3 @@ class GetServicoUseCase:
 
     def execute(self, servico_id: int) -> Servico | None:
         return self.repository.get_by_id(servico_id)
-
