@@ -10,6 +10,7 @@ class CreateServicoUseCase:
     def execute(self, data: ServicoCreateDTO) -> Servico:
         servico = Servico(
             id=None,
+            tipo=data.tipo,
             nome=data.nome,
             descricao=data.descricao,
             preco=data.preco,
@@ -17,4 +18,3 @@ class CreateServicoUseCase:
             ativo=data.ativo,
         )
         return self.repository.create(servico)
-

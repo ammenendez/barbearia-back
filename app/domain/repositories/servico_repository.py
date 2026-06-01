@@ -23,4 +23,3 @@ class ServicoRepository(ABC):
     @abstractmethod
     def delete(self, servico_id: int) -> None:
         raise NotImplementedError
-

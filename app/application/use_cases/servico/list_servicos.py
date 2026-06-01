@@ -8,4 +8,3 @@ class ListServicosUseCase:
 
     def execute(self) -> list[Servico]:
         return self.repository.list_all()
-
